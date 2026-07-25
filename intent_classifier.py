@@ -30,7 +30,6 @@ class IntentClassification(BaseModel):
 
 _structured_llm = None
 
-
 def _get_structured_llm():
     global _structured_llm
     if _structured_llm is None:
